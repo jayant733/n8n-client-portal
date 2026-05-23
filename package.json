@@ -1,6 +1,6 @@
 {
   "name": "flowengine",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Self-hosted white-label client portal for automation agencies. Manage teams, invite clients, build templates, connect your own n8n.",
   "author": "Jayant Sharma <jayant.sharma2023@vitstudent.ac.in>",
   "private": true,
